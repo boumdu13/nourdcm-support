@@ -1,3 +1,10 @@
+## 📱 Télécharger NourDCM pour Android
+
+* **Téléchargement direct (APK v1.0.0) :** [NourDCM_v1_app-release.apk](https://github.com)
+* **Installation :** Téléchargez le fichier `.apk` sur votre smartphone ou tablette Android, ouvrez-le et autorisez l’installation depuis cette source si demandé.
+
+---
+
 # NourDCM — Assistance & Documentation
 
 **NourDCM** est une application mobile dédiée à la visualisation d’examens d’imagerie médicale au format **DICOM** sur iPhone et iPad.
