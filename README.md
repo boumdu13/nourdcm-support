@@ -1,3 +1,10 @@
+## 📱 Version Android (Accès Privé sur Demande)
+
+* **Distribution sur invitation :** La version Android de **NourDCM** est distribuée uniquement sur accès nominatif.
+* **Contact :** Envoyez votre demande à **hadjunid@gmail.com** en précisant votre nom et votre spécialité.
+
+---
+
 ## 🔒 Télécharger NourDCM pour Android (Protégé par mot de passe)
 
 L’archive Android est chiffrée par mot de passe :
