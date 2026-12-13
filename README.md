@@ -5,15 +5,6 @@
 
 ---
 
-## 🔒 Télécharger NourDCM pour Android (Protégé par mot de passe)
-
-L’archive Android est chiffrée par mot de passe :
-1. **Demander le mot de passe :** envoyez un e-mail à **[hadjunid@gmail.com](mailto:hadjunid@https://gmail.com.)**
-2. **Télécharger l’archive sécurisée :** [NourDCM_v1_Android.zip](https://github.com)
-3. **Installation :** extrayez le fichier `.zip` sur votre appareil Android avec le mot de passe reçu, puis ouvrez `NourDCM_v1_app-release.apk`.
-
----
-
 # NourDCM — Assistance & Documentation
 
 **NourDCM** est une application mobile dédiée à la visualisation d’examens d’imagerie médicale au format **DICOM** sur iPhone et iPad.
