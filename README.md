@@ -35,7 +35,7 @@ NourDCM ouvre directement :
 ## 📩 Contact Support
 Pour toute question technique, demande d’assistance ou signalement :
 * **E-mail :** hadjunid@gmail.com
-* **Tickets GitHub :** https://https://github.com/issues
+* **Tickets GitHub :** https://github.com/boumdu13/nourdcm-support/issues
 
 ---
 
