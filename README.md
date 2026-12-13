@@ -5,9 +5,9 @@
 ---
 
 ## 🌐 Liens officiels
-* **Page d’accueil :** https://github.io
-* **Assistance & FAQ (Support URL) :** https://github.io
-* **Politique de confidentialité (Privacy Policy URL) :** https://github.io
+* **Page d’accueil :** https://boumdu13.github.io/nourdcm-support/
+* **Assistance & FAQ (Support URL) :** https://boumdu13.github.io/nourdcm-support/support.html
+* **Politique de confidentialité (Privacy Policy URL) :** https://boumdu13.github.io/nourdcm-support/privacy.html
 
 ---
 
@@ -34,8 +34,8 @@ NourDCM ouvre directement :
 
 ## 📩 Contact Support
 Pour toute question technique, demande d’assistance ou signalement :
-* **E-mail :** [hadjunid@gmail.com](mailto:hadjunid@gmail.com)
-* **Tickets GitHub :** [Ouvrir une demande d’assistance](https://github.com)
+* **E-mail :** hadjunid@gmail.com
+* **Tickets GitHub :** https://https://github.com/issues
 
 ---
 
