@@ -1,7 +1,9 @@
-## 📱 Télécharger NourDCM pour Android
+## 🔒 Télécharger NourDCM pour Android (Protégé par mot de passe)
 
-* **Téléchargement direct (APK v1.0.0) :** [NourDCM_v1_app-release.apk](https://github.com)
-* **Installation :** Téléchargez le fichier `.apk` sur votre smartphone ou tablette Android, ouvrez-le et autorisez l’installation depuis cette source si demandé.
+L’archive Android est chiffrée par mot de passe :
+1. **Demander le mot de passe :** envoyez un e-mail à **[hadjunid@gmail.com](mailto:hadjunid@https://gmail.com.)**
+2. **Télécharger l’archive sécurisée :** [NourDCM_v1_Android.zip](https://github.com)
+3. **Installation :** extrayez le fichier `.zip` sur votre appareil Android avec le mot de passe reçu, puis ouvrez `NourDCM_v1_app-release.apk`.
 
 ---
 
